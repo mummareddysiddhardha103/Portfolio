@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mummareddy Siddhardha | Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background-color: #f4f6f8;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #0a66c2;
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            margin-top: 10px;
+        }
+
+        nav {
+            background: #fff;
+            display: flex;
+            justify-content: center;
+            padding: 15px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #0a66c2;
+            margin: 8px 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            padding: 50px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #0a66c2;
+        }
+
+        .about p {
+            text-align: center;
+            font-size: 1.1rem;
+        }
+
+        /* Card common */
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.08);
+            max-width: 800px;
+            margin: auto;
+        }
+
+        .card h3 {
+            color: #0a66c2;
+            margin-bottom: 8px;
+        }
+
+        .card p {
+            margin: 5px 0;
+        }
+
+        .skills {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .skill-box {
+            background: white;
+            padding: 20px;
+            text-align: center;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.08);
+            font-weight: bold;
+        }
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .project-card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.08);
+        }
+
+        .project-card h3 {
+            margin-bottom: 10px;
+            color: #0a66c2;
+        }
+
+        /* Coding Profile */
+        .coding-card {
+            max-width: 400px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .coding-card a {
+            display: inline-block;
+            margin-top: 15px;
+            background: #0a66c2;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .contact {
+            text-align: center;
+        }
+
+        .contact a {
+            display: inline-block;
+            margin: 10px;
+            text-decoration: none;
+            color: white;
+            background: #0a66c2;
+            padding: 10px 20px;
+            border-radius: 5px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #222;
+            color: white;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>Mummareddy Siddhardha</h1>
+        <p>Java Developer | SQL | HTML | CSS | DSA | OOPS | Bootstrap</p>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#coding">Coding Profile</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- ABOUT -->
+    <section id="about" class="about">
+        <h2>About Me</h2>
+        <p>
+            I am a B.Tech final-year student with a strong foundation in Java, OOPS, SQL, HTML, and CSS.
+            I have hands-on experience in developing small applications and web pages.
+            I am passionate about problem-solving and eager to begin my career as a software developer.
+        </p>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education">
+        <h2>Education</h2>
+        <div class="card">
+            <h3>Bachelor of Technology (B.Tech)</h3>
+            <p><strong>Branch:</strong>Artificial Intelligence & Data Science</p>
+            <p><strong>College:</strong> Audisankara Institute of Technology</p>
+            <p><strong>University:</strong> Jawaharlal Nehru Technological University Anantapur</p>
+            <p><strong>Duration:</strong> October 2022 – May 2026</p>
+            <p><strong>Status:</strong> Final Year</p>
+        </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience">
+        <h2>Work Experience</h2>
+        <div class="card">
+            <h3>Intern</h3>
+            <p><strong>Company:</strong> Demy Software Solutions</p>
+            <p><strong>Duration:</strong> July 2025 – February 2026</p>
+            <p>
+                Worked on Java and web-based projects, improved understanding of
+                OOPS concepts, database operations using SQL, and front-end
+                development with HTML, CSS, and Bootstrap.
+            </p>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+        <h2>Skills</h2>
+        <div class="skills">
+            <div class="skill-box">Java</div>
+            <div class="skill-box">OOPS</div>
+            <div class="skill-box">SQL</div>
+            <div class="skill-box">HTML</div>
+            <div class="skill-box">CSS</div>
+            <div class="skill-box">Bootstrap</div>
+            <div class="skill-box">DSA</div>
+            <div class="skill-box">Microsoft Excel</div>
+        </div>
+    </section>
+
+   <!----- Project Section ------>
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+
+        <!-- Login UI Project -->
+        <div class="project-card">
+            <h3>Login Page UI</h3>
+            <p>
+                Responsive login page built using HTML and CSS with a clean
+                and user-friendly interface.
+            </p>
+            <p><strong>Role:</strong> Frontend Developer</p>
+            <p>
+                🔗 
+                <a href="https://mummareddysiddhardha103.github.io/Login-Page-UI/" target="_blank">
+                    Live Demo
+                </a>
+            </p>
+        </div>
+
+        <!-- Calculator Application -->
+        <div class="project-card">
+            <h3>Calculator Application</h3>
+            <p>
+                Web-based calculator application developed using HTML,
+                CSS, and JavaScript to perform basic arithmetic operations.
+            </p>
+            <p><strong>Role:</strong> Frontend Developer</p>
+            <p>
+                🔗 
+                <a href="https://mummareddysiddhardha103.github.io/Calculator-app/" target="_blank">
+                    Live Demo
+            </a>
+            </p>
+        </div>
+
+        <!-- E-Commerce Console Application -->
+        <div class="project-card">
+            <h3>Flipkart E-Commerce Console Application</h3>
+            <p>
+                Java console-based e-commerce application simulating an online
+                shopping system with product selection, cart management,
+                billing, and payment validation.
+            </p>
+            <p><strong>Role:</strong> Java Developer</p>
+            <p style="color:#777; font-style:italic;">
+                Console Application – Source Code Available
+            </p>
+        </div>
+
+        <!-- Student Management System -->
+        <div class="project-card">
+            <h3>Student Management System</h3>
+            <p>
+                Java console-based application implementing OOPS concepts
+                to manage student records such as add, view, search,
+                and delete operations.
+            </p>
+            <p><strong>Role:</strong> Java Developer</p>
+            <p style="color:#777; font-style:italic;">
+                Console Application – Source Code Available
+            </p>
+        </div>
+
+        <!-- Database Design -->
+        <div class="project-card">
+            <h3>Database Design</h3>
+            <p>
+                Designed normalized relational databases using SQL constraints
+                to ensure data integrity and reduce redundancy.
+            </p>
+            <p><strong>Role:</strong> Database Designer</p>
+            <p style="color:#777; font-style:italic;">
+                SQL Design Project
+            </p>
+        </div>
+
+    </div>
+</section>
+
+
+    <!-- CODING PROFILE -->
+    <section id="coding">
+        <h2>Coding Profile</h2>
+        <div class="coding-card">
+            <h3>Problem Solving</h3>
+            <p>Actively practicing coding problems on competitive platforms.</p>
+            <a href="https://www.geeksforgeeks.org/profile/mummareddysi8kfz?tab=activity" target="_blank">
+                View Coding Profile
+            </a>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+        <h2>Contact</h2>
+        <p>📞 +91 9177732189</p>
+        <a href="mailto:mummareddysiddhardha103@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/siddhardha-mummareddy-51882a279" target="_blank">LinkedIn</a>
+        <a href="https://github.com/mummareddysiddhardha103" target="_blank">GitHub</a>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Mummareddy Siddhardha | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
